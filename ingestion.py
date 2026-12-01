@@ -1,3 +1,4 @@
+import sys
 import asyncio
 import os
 import re
@@ -38,6 +39,7 @@ vectorstore = PineconeVectorStore(
 tavily_extract = TavilyExtract()
 tavily_map = TavilyMap(max_depth=5, max_breadth=20, max_pages=1000)
 tavily_crawl = TavilyCrawl()
+
 
 LLMS_TXT = "https://docs.langchain.com/llms.txt"
 
